@@ -1,0 +1,41 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "streams": [
+      {
+        "format": "MP4",
+        "id": "3341511359568707904",
+        "url": "https://bcdnxw.hakunaymatata.com/bt/4869deb26f2a11044caeb9f5b5a4aa00.mp4?sign=8f674b08c59f054aec41d47832f504b2&t=1774006594",
+        "resolutions": "360",
+        "size": "62136154",
+        "duration": 1348,
+        "codecName": "h264"
+      },
+      {
+        "format": "MP4",
+        "id": "7312057297990484904",
+        "url": "https://bcdnxw.hakunaymatata.com/bt/3b9c20c4d7ea9503f67030f7ce27df90.mp4?sign=e1a0a206b774b61fa5c134728cd9eaa8&t=1774006708",
+        "resolutions": "480",
+        "size": "96544614",
+        "duration": 1348,
+        "codecName": "h264"
+      },
+      {
+        "format": "MP4",
+        "id": "1448828089513003528",
+        "url": "https://bcdnxw.hakunaymatata.com/convert-h264/b9f5cc1d833b4c5a58d25b28938f9f0c.mp4?sign=614f933b823526d2e39844a1f424cb97&t=1774005771",
+        "resolutions": "1080",
+        "size": "272972395",
+        "duration": 1348,
+        "codecName": "h264"
+      }
+    ],
+    "freeNum": 999,
+    "limited": false,
+    "limitedCode": "",
+    "dash": [],
+    "hls": [],
+    "hasResource": true
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "123Movies_i18n_lang",
+    "value": "en",
+    "domain": "movies.123movies.hk",
+    "path": "/",
+    "expires": 1805545616,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "123Movies_token",
+    "value": "%22eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjUyNTcwOTEwMTg2NzUwODI2MTYsImF0cCI6MywiZXh0IjoiMTc3NDAwOTYyNCIsImV4cCI6MTc4MTc4NTYyNCwiaWF0IjoxNzc0MDA5MzI0fQ.4OFJn9Kzm6bJpoKq5LK-3RBN7aFHh7yv27PxRUcHGRc%22",
+    "domain": "movies.123movies.hk",
+    "path": "/",
+    "expires": 1789561622.505611,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

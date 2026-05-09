@@ -1,0 +1,15 @@
+{
+  "url": "https://movies.123movies.hk/wefeed-h5api-bff/subject/play?subjectId=5539220821668940352&se=3&ep=1&detailPath=youngins-qPxHkRMGbB6",
+  "method": "GET",
+  "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://movies.123movies.hk/movies/youngins-qPxHkRMGbB6?id=5539220821668940352&type=/movie/detail&detailSe=&detailEp=&lang=en",
+    "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+    "sec-ch-ua-mobile": "?0",
+    "x-client-info": "{\"timezone\":\"Africa/Nairobi\"}",
+    "x-source": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "accept": "application/json"
+  },
+  "payload": null
+}
